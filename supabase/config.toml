@@ -1,0 +1,4 @@
+project_id = "codesnip"
+
+[functions.fetch-source]
+verify_jwt = false
